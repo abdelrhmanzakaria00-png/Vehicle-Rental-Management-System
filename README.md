@@ -39,3 +39,16 @@ Templates | Building reusable generic data structures |
 
 ## Team Project
  Developed collaboratively as part of a university Data Structures course project.
+
+## 📸 Project Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Available Vehicles
+
+![Vehicles List](screenshots/vehicle-list.png)
+
+### Vehicle Rental
+
+![Vehicle Rental](screenshots/vehicle-rental.png)
